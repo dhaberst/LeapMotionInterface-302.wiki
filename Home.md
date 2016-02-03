@@ -1,4 +1,4 @@
-Welcome to the cuddly-quack wiki!
+Welcome to the LeapMotionInterface-302 wiki!
 
 The team consists of:
 * Daniel Haberstock (dhaberst@ualberta.ca)
