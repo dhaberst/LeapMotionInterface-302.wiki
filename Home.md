@@ -13,3 +13,6 @@ TA: Mike Feist -- Client: Kumar Punitakumar
 The goal of our project is to implement a system that allows a user to
 interact with an object using hand motions and gestures. We will use a high level
 3D graphics toolkit to create an object and then interface it using the leap motion.
+
+# Client Specification
+[[Client Specification |https://github.com/dhaberst/LeapMotionInterface-302/wiki/Client-Specification]]
