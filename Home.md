@@ -18,4 +18,4 @@ interact with an object using hand motions and gestures. We will use a high leve
 [[Client Specification |https://github.com/dhaberst/LeapMotionInterface-302/wiki/Client-Specification]]
 
 # Project Design Report
-[[Client Specification |https://github.com/dhaberst/LeapMotionInterface-302/blob/master/doc/HCIProjectDesignReport.pdf]]
+# [[Project Design Report |https://github.com/dhaberst/LeapMotionInterface-302/blob/master/doc/HCIProjectDesignReport.pdf]]
