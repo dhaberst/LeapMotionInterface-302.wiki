@@ -1,5 +1,6 @@
 ### Meeting Notes 3 March 2016
 Meeting was held in CSC break out room. 
+
 Members in attendance : 
 Daniel Haberstock 
 Marcin Pietrasik 
