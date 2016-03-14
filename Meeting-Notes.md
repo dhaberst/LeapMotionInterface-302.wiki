@@ -8,8 +8,10 @@ Maciej Ogrocki
 
 Summary : Discussed Weekly goals, Discussed Documentation and meeting with TA. Decided on next weeks goals as well as general division of Model View Controller of project.
 
+
 ### Meeting Notes 14 March 2016
 Meeting was held in the class room after class 
+
 Members in attendance : 
 Daniel Haberstock 
 Marcin Pietrasik 
