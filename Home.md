@@ -19,3 +19,6 @@ interact with an object using hand motions and gestures. We will use a high leve
 
 # Project Design Report
 [[Project Design Report |https://github.com/dhaberst/LeapMotionInterface-302/blob/master/doc/HCIProjectDesignReport.pdf]]
+
+# Final Project Design Report
+[[Final Project Design Report |https://github.com/dhaberst/LeapMotionInterface-302/blob/master/doc/HCIFinalDesignReport.pdf]]
